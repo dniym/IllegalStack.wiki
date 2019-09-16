@@ -9,5 +9,5 @@ To enable / disable this protection use the following command: **/istack toggle 
 
 ***
 * <A href="https://github.com/dniym/IllegalStack/wiki/ItemNamesToRemove">ItemNamesToRemove</a> - Item names to watch for.
-* <a href="https://github.com/dniym/IllegalStack/wiki/WarnPlayerThenKickInsteadOfNotify">ItemLoresToRemove</a> - Item lores to watch for.
+* <a href="https://github.com/dniym/IllegalStack/wiki/ItemLoresToRemove">ItemLoresToRemove</a> - Item lores to watch for.
 * <a href="https://github.com/dniym/IllegalStack/wiki/NameLoreStrictMatchMode">NameLoreStrictMatchMode</a> - If this value is true, then the item name or lore line must EXACTLY match including color codes, when set to false as long as the text is included in the lore or name a match will be detected.
