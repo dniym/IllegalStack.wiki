@@ -49,7 +49,7 @@ _**(may not be active in ALL server versions but not specific to a single versio
 3. <A href="https://github.com/dniym/IllegalStack/wiki/PreventHoppersToUnloadedChunks">Prevents the hopper across unloaded chunks dupe.</a>
 4. <A href="https://github.com/dniym/IllegalStack/wiki/PreventNestedShulkers">Prevents players from putting shulker boxes inside other shulker boxes.
 5. <A href="https://github.com/dniym/IllegalStack/wiki/PreventCactusDupe">Prevents zero tick exploits.</a>
-6. <A href="https://github.com/dniym/IllegalStack/wiki/PreventCactusDupe">Prevents rail/carpet dupers.</a>
+6. <A href="https://github.com/dniym/IllegalStack/wiki/PreventRailDupe">Prevents rail/carpet dupers.</a>
 
 # **User Requested / Less Common Protections: **
 _**(Most of the following are not needed for most users of this plugin, they are very special case use.) Please don't turn these on just because they're off, again it is quite rare you will ever need to turn them on. **_
