@@ -12,7 +12,7 @@ Illegal Stack offers the following features and protections:
 2. <A href="https://github.com/dniym/IllegalStack/wiki/PreventFoodDupe">Prevents the food dupe</a></LI>
 3. Prevents villager trade exploits
    * <A href="https://github.com/dniym/IllegalStack/wiki/VillagerTradeCheesing">Workstation replacement exploit</a>.
-   * zombie villager cure exploit.
+   * <A href="https://github.com/dniym/IllegalStack/wiki/ZombieVillagerTransformChance">zombie villager cure exploit</a>.
    * <A href="https://github.com/dniym/IllegalStack/wiki/VillagerRestockTime">broken restock timer exploit</a>.
 
 # **1.13 Protections:**
