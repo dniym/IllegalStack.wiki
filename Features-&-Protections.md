@@ -13,7 +13,7 @@ Illegal Stack offers the following features and protections:
 3. Prevents villager trade exploits
    * <A href="https://github.com/dniym/IllegalStack/wiki/VillagerTradeCheesing">Workstation replacement exploit</a>.
    * zombie villager cure exploit.
-   * broken restock timer exploit.
+   * <A href="https://github.com/dniym/IllegalStack/wiki/VillagerRestockTime">broken restock timer exploit</a>.
 
 # **1.13 Protections:**
 1. Prevents villager swim exploit.
