@@ -17,7 +17,7 @@ Illegal Stack offers the following features and protections:
 
 # **1.13 Protections:**
 1. <A href="https://github.com/dniym/IllegalStack/wiki/PreventVillagerSwimExploit">Prevents villager swim exploit.</a>
-2. <A href="https://github.com/dniym/IllegalStack/wiki/PreventExcessiveFireworkExploit>"Excessive firework exploit.</a>
+2. <A href="https://github.com/dniym/IllegalStack/wiki/PreventExcessiveFireworkExploit">Excessive firework exploit.</a>
 
 # **1.12 Protections:**
 1. Prevents the recipe book dupe.
