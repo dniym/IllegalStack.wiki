@@ -4,7 +4,3 @@ This is the currently set character set that IllegalStack compares sign and book
 ***
 
 * To change the selected character set **/istack value set ValidCharset (new charset)**
-***
-
-
-This protection has no extra options.
