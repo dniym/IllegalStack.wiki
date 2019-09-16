@@ -1,5 +1,5 @@
 # Commands
-**/Istack protections**  _-Shows the status and allows configuration of all Protections_
+**<a href="https://github.com/dniym/IllegalStack/wiki/inGameConfig">/Istack protections</a>**  _-Shows the status and allows configuration of all Protections_
 
 **/Istack toggle <protection>** _-Allows you to toggle a protection on/off by name_
 
