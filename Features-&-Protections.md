@@ -21,7 +21,7 @@ Illegal Stack offers the following features and protections:
 
 # **1.12 Protections:**
 1. <A href="https://github.com/dniym/IllegalStack/wiki/PreventRecipeDupe">Prevents the recipe book dupe.</a>
-2. Prevents the item frame / piston dupe.
+2. <A href="https://github.com/dniym/IllegalStack/wiki/PreventItemFramePistonDupe">Prevents the item frame / piston dupe.</a>
    
 # **Protections affecting ALL versions of spigot/minecraft:**
 1. End and Nether portal duping methods.
