@@ -9,7 +9,7 @@ Several placeholders are used to send data to the messages, you'll want to keep 
 ~item~ --> The item type affected by a protection.
 ~amount~ --> The amount of a ~item~
 ~block~ -> the block type of a block.
-@ --> The location where a protection happened.
+@ --> The location where a exploit happened.
 
 ~value~ --> Value of a option (staff commands only)
 ~protection~ --> The Protection affected (staff commands/in game editor only)
