@@ -51,3 +51,12 @@ Illegal Stack offers the following features and protections:
 5. Prevents zero tick exploits.
 6. Prevents rail/carpet dupers.
 
+**User Requested / Less Common Protections: **
+# (Most of the following are not needed for most users of this plugin, they are very special case use.) Please don't turn these on just because they're off, again it is quite rare you will ever need to turn them on.
+
+1) Ability to remove items from players/inventories based on their name.
+2) Ability to remove items from players/inventories based on their lore.
+3) Ability to set the plugin to notify for selected protections only INSTEAD of blocking (likely to be really spammy)
+4) Ability to prevent players with access to /gmc from bringing in items from single player worlds via the creative tab. (Requires protocollib)
+5) Ability to prevent zombies from ever picking up items.  (old drowned dupe)
+6) Ability to reset spawners of a specific type to pig spawners (when mined via silk touch)
