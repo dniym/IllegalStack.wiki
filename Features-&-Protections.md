@@ -7,6 +7,7 @@ Illegal Stack offers the following features and protections:
 4) Configure / Translate almost every message sent by IllegalStack in messages.yml
 
 **1.14 Protections:**
+
 1)Prevents the Silk Touch Book Exploit.
 2)Prevents the food dupe
 3)Prevents villager trade exploits
