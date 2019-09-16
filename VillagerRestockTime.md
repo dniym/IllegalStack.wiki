@@ -6,7 +6,7 @@ This bug is listed as fixed however no update has been pushed out yet, so we may
 
 
 ***
-To adjust the number of minutes between villager restocks use the following command.: **/istack value set VillagerRestockTime <<minutes>> **
+To adjust the number of minutes between villager restocks use the following command.: **/istack value set VillagerRestockTime (MINUTES)**
 
 ***
 This protection has no extra options.
