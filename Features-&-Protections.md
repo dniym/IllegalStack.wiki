@@ -48,7 +48,7 @@ _**(may not be active in ALL server versions but not specific to a single versio
 2. <A href="https://github.com/dniym/IllegalStack/wiki/DisableChestsOnMobs">Prevents dupes involving mobs which have chests</a>
 3. <A href="https://github.com/dniym/IllegalStack/wiki/PreventHoppersToUnloadedChunks">Prevents the hopper across unloaded chunks dupe.</a>
 4. <A href="https://github.com/dniym/IllegalStack/wiki/PreventNestedShulkers">Prevents players from putting shulker boxes inside other shulker boxes.
-5. Prevents zero tick exploits.
+5. <A href="https://github.com/dniym/IllegalStack/wiki/PreventCactusDupe">Prevents zero tick exploits.</a>
 6. Prevents rail/carpet dupers.
 
 # **User Requested / Less Common Protections: **
