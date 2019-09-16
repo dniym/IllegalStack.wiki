@@ -2,6 +2,7 @@
   <ol>
   <r:children:each>
     <li><a href="#<r:slug />"><r:title /></a></li>
+    <li><a href="#How-do-I-edit-the-configuration"><r:title /></a></li>
   </r:children:each>
   </ol>
 </div>
