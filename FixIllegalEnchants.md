@@ -14,4 +14,4 @@ This protection ONLY functions if turned on, and can usually safely be left off.
 To enable / disable this protection use the following command: **/istack toggle FixIllegalEnchants**
 
 ***
-* **<A href="https://github.com/dniym/IllegalStack/wiki/MinecartBlockWhiteList">EnchantedItemWhiteList</a>** - Will skip fixing any item exactly matching the type,name and lore.
+* **<A href="https://github.com/dniym/IllegalStack/wiki/EnchantedItemWhiteList">EnchantedItemWhiteList</a>** - Will skip fixing any item exactly matching the type,name and lore.
