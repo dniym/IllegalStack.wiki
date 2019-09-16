@@ -5,7 +5,7 @@ If you edit the config.yml manually with a text editor and save your changes you
 
 We highly recommend using the built in config editor instead of the old-school way of editing config.yml directly as if you make a mistake entering values (like entering words instead of numbers for a specific protection) you might end up with a protection that does not function properly.    IllegalStack will try to validate all config values when the plugin starts but the in game editor will prevent you from making a mistake in the first place.
 
-`ConfigVersion: '2.0'
+```ConfigVersion: '2.0'
 Exploits:
   1_14_Exploits:
     Misc:
@@ -95,4 +95,4 @@ UserRequested:
     PreventZombieItemPickup: false #Prevents zombies from picking up items normally, this was used to prevent the drowned dupe and is off by default, left in as it was requested by a user.
   Spawners:
     ResetSpawnersOfType: [] #Resets a spawner of a given <Entity_Type> to a pig spawner if mined, only really useful if you have a silk spawner plugin and some specific spawners in the world that you don't want to allow players to mine.
-`
+```
