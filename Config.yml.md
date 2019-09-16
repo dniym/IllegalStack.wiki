@@ -1,4 +1,4 @@
-The following is a list of all possible config.yml settings.   Not ALL of these options will show up in every config.yml however as the plugin will generate the config.yml based on your server settings.     For example if you are running a 1.12 minecraft server, then you will not see any protections listed that only apply to 1.13/1.14.    If you change your server version the relevant values will be automatically added to config.yml
+The following is a list of all possible config.yml settings.   Not ALL of these options will show up in every config.yml however as the plugin will generate the config.yml based on your servers version.     For example if you are running a 1.12 minecraft server, then you will not see any protections listed that only apply to 1.13/1.14.    If you change your server version the relevant values will be automatically added to config.yml
 
 ## IMPORTANT 
 If you edit the config.yml manually with a text editor and save your changes you *MUST* use the following command to apply the changes:   * /istack reload *  if you do not use the built in reload command your changes will be lost whenever the server restarts.
