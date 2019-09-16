@@ -9,5 +9,6 @@ IllegalStack has a powerful in game editor which can show you at a glance what p
 
 Method 2 - Editing config.yml.
 You may edit the config.yml just like with any other spigot plugin but if you do so with the server running you MUST use the **/istack reload** command _after_ you make your changes.   If you fail to use **/istack reload** command your changes will be lost.
-**TODO LINK TO CONFIG OPTIONS***
+# [Config.yml Editing](https://github.com/dniym/IllegalStack/wiki/Config.yml)
+
 
