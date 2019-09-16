@@ -38,7 +38,7 @@ Illegal Stack offers the following features and protections:
    * option to blacklist or whitelist items.
    * Allows the removal of specific item types from players/inventories (eg bedrock)
    * destroys overstacked items found in hoppers.
-6. Block Players above the nether.
+6. <A href="https://github.com/dniym/IllegalStack/wiki/BlockPlayersAboveNether">Block Players above the nether.</A>
 7. Prevent's players from being able to destroy bedrock.
 8. Prevents auto clicker fishing and detects fishing mods.
 9. Prevents tnt dupers requiring indrect block power.
