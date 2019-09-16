@@ -56,7 +56,7 @@ _**(Most of the following are not needed for most users of this plugin, they are
 
 1) <A href="https://github.com/dniym/IllegalStack/wiki/RemoveItemsMatchingName">Ability to remove items from players/inventories based on their name.</a>
 2) <A href="https://github.com/dniym/IllegalStack/wiki/RemoveItemsMatchingName">Ability to remove items from players/inventories based on their lore.</a>
-3) Ability to set the plugin to notify for selected protections only INSTEAD of blocking (likely to be really spammy)
+3) <A href="https://github.com/dniym/IllegalStack/wiki/NotifyInsteadOfBlockExploits">Ability to set the plugin to notify for selected protections only INSTEAD of blocking</a> (likely to be really spammy)
 4) Ability to prevent players with access to /gmc from bringing in items from single player worlds via the creative tab. (Requires protocollib)
 5) Ability to prevent zombies from ever picking up items.  (old drowned dupe)
 6) Ability to reset spawners of a specific type to pig spawners (when mined via silk touch)
