@@ -1,0 +1,4 @@
+All that you need to do to setup IllegalStack on your server is simply drop the <A href="https://www.spigotmc.org/resources/dupe-fixes-illegal-stack-remover.44411/download?version=293461">latest version</a> of IllegalStack in your plugins folder and restart.
+
+IllegalStack will automatically detect your server version and enable the appropriate protections for your server, these protections and values will be stored in a file named config.yml.   You *CAN* edit <a href="https://github.com/dniym/IllegalStack/wiki/Config.yml">config.yml</a> with a text editor if you wish but we recommend using the in game <a href="https://github.com/dniym/IllegalStack/wiki/inGameConfig">/istack prot</a> command to tweak IllegalStack's protections as IllegalStack will ensure that you're entering the right type of value and don't make any mistakes.
+
