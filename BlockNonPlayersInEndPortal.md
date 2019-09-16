@@ -7,6 +7,6 @@ This setting prevents non player entities from traveling through the end portal 
 To enable / disable this protection use the following command: **/istack toggle BlockNonPlayersInEndPortal**
 
 ***
-* EndWhiteList - Add any entities you would like to be able to travel to the end.   Be warned if the creature is able to pick up items or have an inventory players WILL be able to dupe on your server.
+* <A href="https://github.com/dniym/IllegalStack/wiki/EndWhiteList">EndWhiteList</a> - Add any entities you would like to be able to travel to the end.   Be warned if the creature is able to pick up items or have an inventory players WILL be able to dupe on your server.
 * EndWhiteListMode - If TRUE this list is a whitelist, if FALSE this list is a blacklist.","",0),
 * NotifyBlockedPortalAttempts - Notify staff whenever a portal attempt is blocked, this option is OFF by default as sand duper setups can be very spammy.
