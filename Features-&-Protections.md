@@ -1,27 +1,28 @@
 Illegal Stack offers the following features and protections:
 
-Plugin Customization
+**Plugin Customization**
 1) Exploit Logging - Saves all exploits to a separate file.
 2) Per World Exploit Protection - Disable IllegalStack checks in specified worlds.
 3) In Game Notifications - Send a notification to your staff|players whenever an exploit is detected.
 4) Configure / Translate almost every message sent by IllegalStack in messages.yml
 
-1.14 Protections:
+**1.14 Protections:**
 1)Prevents the Silk Touch Book Exploit.
 2)Prevents the food dupe
 3)Prevents villager trade exploits
    a) Workstation replacement exploit.
    b) zombie villager cure exploit.
    c) broken restock timer exploit.
-1.13 Protections:
+
+**1.13 Protections:**
 1) Prevents villager swim exploit.
 2) Prevents an exploit that allowed the creation of fireworks with an excessive number of effects.
 
-1.12 Protections:
+**1.12 Protections:**
 1) Prevents the recipe book dupe.
 2) Prevents the item frame / piston dupe.
    
-Protections affecting ALL versions of spigot/minecraft:
+**Protections affecting ALL versions of spigot/minecraft:**
 1) End and Nether portal duping methods.
 2) Oversized Chunk Saving exploit with signs and books.
 3) Prevents pistons from being able to glitch minecarts inside solid blocks.
