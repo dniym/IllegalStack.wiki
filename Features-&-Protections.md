@@ -10,9 +10,9 @@ Illegal Stack offers the following features and protections:
 1) Prevents the Silk Touch Book Exploit.
 2) Prevents the food dupe
 3) Prevents villager trade exploits
-   a) Workstation replacement exploit.
+   *a ) Workstation replacement exploit.
    b) zombie villager cure exploit.
-   c) broken restock timer exploit.
+   c) broken restock timer exploit.*
 
 **1.13 Protections:**
 1) Prevents villager swim exploit.
