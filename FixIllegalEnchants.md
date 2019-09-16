@@ -2,6 +2,13 @@
 Will correct any enchantment level found that is larger than vanilla minecraft allows, this option is OFF by default because there are currently no known exploits that allow for the creation of such items.   However; plugins do sometimes create ultra strong items, or if you've had an admin who used the /give command to create some really OP things then this option will remove those items.
 * Fixes any enchantment that has its level greater than the vanilla limits (Unbreaking 10 on a pickaxe), and reduces it to the highest vanilla allowed level.
 * Removes any enchantment found on an item that could not normally be put there (Damage_All on a stick, Infinity on a shovel)
+
+***
+This protection has detection for the following 3rd party plugins:
+* McMMO
+* SlimeFun
+* EpicRename
+This protection ONLY functions if turned on, and can usually safely be left off.   However it can detect what would be otherwise Illegal Enchantments on items created by these plugins and it will ignore them without you ever needing to do anything.
 ***
 To enable / disable this protection use the following command: **/istack toggle FixIllegalEnchants**
 
