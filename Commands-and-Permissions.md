@@ -19,6 +19,7 @@
     description: Allows users with this perm to receive in game notifications of offenses
     default: op
   illegalstack.groupstack:
-    description: Any player given this permission will be allowed to have specific overstacked whitelisted items (GroupStack[ <MATERIAL_NAME1>,<MATERIAL_NAME2> ])
+    description: Any player given this permission will be allowed to have specific 
+      overstacked whitelisted items (GroupStack[ <MATERIAL_NAME1>,<MATERIAL_NAME2> ])
     default: op
 ```
