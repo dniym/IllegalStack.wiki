@@ -28,16 +28,16 @@ Illegal Stack offers the following features and protections:
 2. Oversized Chunk Saving exploit with signs and books.
 3. Prevents pistons from being able to glitch minecarts inside solid blocks.
 4. Fixes items with non vanilla enchantment levels.
-  * (Supports several major 3rd party plugins that break this rule.)
-  * MCMMO
-  * Slimefun
-  * EpicRename
+   * (Supports several major 3rd party plugins that break this rule.)
+   * MCMMO
+   * Slimefun
+   * EpicRename
 5. Removes or Fixes items with an amount that is larger than the vanilla stack size.
-  * allows for users with a permission to bypass this check.
-  * allows admins to bypass this check.
-  * option to blacklist or whitelist items.
-  * Allows the removal of specific item types from players/inventories (eg bedrock)
-  * destroys overstacked items found in hoppers.
+   * allows for users with a permission to bypass this check.
+   * allows admins to bypass this check.
+   * option to blacklist or whitelist items.
+   * Allows the removal of specific item types from players/inventories (eg bedrock)
+   * destroys overstacked items found in hoppers.
 6. Block Players above the nether.
 7. Prevent's players from being able to destroy bedrock.
 8. Prevents auto clicker fishing and detects fishing mods.
