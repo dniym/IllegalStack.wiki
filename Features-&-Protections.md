@@ -20,7 +20,7 @@ Illegal Stack offers the following features and protections:
 2. <A href="https://github.com/dniym/IllegalStack/wiki/PreventExcessiveFireworkExploit">Excessive firework exploit.</a>
 
 # **1.12 Protections:**
-1. Prevents the recipe book dupe.
+1. <A href="https://github.com/dniym/IllegalStack/wiki/PreventRecipeDupe">Prevents the recipe book dupe.</a>
 2. Prevents the item frame / piston dupe.
    
 # **Protections affecting ALL versions of spigot/minecraft:**
