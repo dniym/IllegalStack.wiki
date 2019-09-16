@@ -1,3 +1,6 @@
+# Welcome to the IllegalStack Wiki!  
+Please click on one of the following links to get more information about this plugin.
+
 <div class="faqlist">
   <ol>
   <r:children:each>
