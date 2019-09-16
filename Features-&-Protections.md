@@ -24,7 +24,7 @@ Illegal Stack offers the following features and protections:
 2. <A href="https://github.com/dniym/IllegalStack/wiki/PreventItemFramePistonDupe">Prevents the item frame / piston dupe.</a>
    
 # **Protections affecting ALL versions of spigot/minecraft:**
-1. End and Nether portal duping methods.
+1. <A href="https://github.com/dniym/IllegalStack/wiki/BlockNonPlayersInEndPortal">End</a> and Nether portal duping methods.
 2. Oversized Chunk Saving exploit with signs and books.
 3. Prevents pistons from being able to glitch minecarts inside solid blocks.
 4. Fixes items with non vanilla enchantment levels.
