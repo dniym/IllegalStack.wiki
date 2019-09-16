@@ -6,7 +6,7 @@
 **/Istack reload** _-Reloads the config.yml file (only ever needed if you edit config.yml with a text editor)_
 
 # Permissions
-**All permissions for this plugin default to OP, to give your lower staff access to them grant them permissions from the spoiler below.**
+**All permissions for this plugin default to OP, to give your lower staff access to them grant them permissions from the list below.**
 
 ```   
   illegalstack.admin:
