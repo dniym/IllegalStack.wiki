@@ -27,7 +27,7 @@ Illegal Stack offers the following features and protections:
 1. <A href="https://github.com/dniym/IllegalStack/wiki/BlockNonPlayersInEndPortal">End</a> and <A href="https://github.com/dniym/IllegalStack/wiki/BlockNonPlayersInNetherPortal">Nether</a> portal duping methods.
 2. <A href="https://github.com/dniym/IllegalStack/wiki/RemoveBooksNotMatchingCharset">Oversized Chunk Saving exploit with signs and books.</a>
 3. <A href="https://github.com/dniym/IllegalStack/wiki/PreventMinecartGlitch">Prevents pistons from being able to glitch minecarts inside solid blocks.</a>
-4. Fixes items with non vanilla enchantment levels.
+4. <A href="https://github.com/dniym/IllegalStack/wiki/FixIllegalEnchants">Fixes items with non vanilla enchantment levels.</A>
    * (Supports several major 3rd party plugins that break this rule.)
    * MCMMO
    * Slimefun
