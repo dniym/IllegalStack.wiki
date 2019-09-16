@@ -1,8 +1,7 @@
 ## ON BY DEFAULT - MC 1.14
 Stops the 1.14.4 consumable / food dupe exploit that allows users to easily duplicate food items.
-* 
-Video Demonstration of Exploit:
-https://www.youtube.com/watch?v=T5BgSxLUPME&feature=youtu.be
+* Video Demonstration of Exploit:
+* https://www.youtube.com/watch?v=T5BgSxLUPME&feature=youtu.be
 
 
 ***
