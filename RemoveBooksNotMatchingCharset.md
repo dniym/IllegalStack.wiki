@@ -1,4 +1,4 @@
-## ON BY DEFAULT - Affects ALL Versions w/ End Portals
+## ON BY DEFAULT - Affects ALL Versions 
 Automatically delete any written book that does not match the charset specified in the configuration (and if the author is NOT on the whitelist).  This exploit is used to create books full of garbage characters that will increase the size of a chunk past what the server will save.  It prevents a chunk from being properly saved and allows players to dupe.  This protection also applies to signs placed in the world.
 
 * Youtube demonstration video: https://youtu.be/uw7vEGhKoH8
