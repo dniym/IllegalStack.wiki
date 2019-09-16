@@ -1,5 +1,6 @@
 The messages.yml file is located in **/plugins/IllegalStack/messages.yml** and can be used to change almost all messages sent by the plugin to your chosen layout/language/format.
-```Several placeholders are used to send data to the messages, you'll want to keep these in the messages regardless of your changes in most cases.
+```
+Several placeholders are used to send data to the messages, you'll want to keep these in the messages regardless of your changes in most cases.
 
 ~author~ --> A books author (only applies to book protections)
 ~name~ --> A player or entity's name that triggered the message.
@@ -14,7 +15,8 @@ The messages.yml file is located in **/plugins/IllegalStack/messages.yml** and c
 ~protection~ --> The Protection affected (staff commands/in game editor only)
 ~status~ --> The status of a protection, ie ON / OFF for the in game editor.
 ```
-```PluginPrefix: '[IllegalStack] -'
+```
+PluginPrefix: '[IllegalStack] -'
 ChestRemoved: removed a chest from a ~entity~ @
 ChestPrevented: prevented ~player~ from putting a chest on a ~entity~ @
 BookRemoved: 'found a book with characters that do NOT match the specified character
