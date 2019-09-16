@@ -46,7 +46,7 @@ Illegal Stack offers the following features and protections:
 _**(may not be active in ALL server versions but not specific to a single version)**_
 1. <A href="https://github.com/dniym/IllegalStack/wiki/PreventBedrockDestruction">Prevent's players from being able to destroy bedrock.</a>
 2. <A href="https://github.com/dniym/IllegalStack/wiki/DisableChestsOnMobs">Prevents dupes involving mobs which have chests</a>
-3. Prevents the hopper across unloaded chunks dupe.
+3. <A href="https://github.com/dniym/IllegalStack/wiki/PreventHoppersToUnloadedChunks">Prevents the hopper across unloaded chunks dupe.</a>
 4. Prevents players from putting shulker boxes inside other shulker boxes.
 5. Prevents zero tick exploits.
 6. Prevents rail/carpet dupers.
