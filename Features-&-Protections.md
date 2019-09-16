@@ -16,7 +16,7 @@ Illegal Stack offers the following features and protections:
    * <A href="https://github.com/dniym/IllegalStack/wiki/VillagerRestockTime">broken restock timer exploit</a>.
 
 # **1.13 Protections:**
-1. Prevents villager swim exploit.
+1. <A href="https://github.com/dniym/IllegalStack/wiki/PreventVillagerSwimExploit">Prevents villager swim exploit.</a>
 2. Prevents an exploit that allowed the creation of fireworks with an excessive number of effects.
 
 # **1.12 Protections:**
