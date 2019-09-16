@@ -1,12 +1,12 @@
 Illegal Stack offers the following features and protections:
 
-**Plugin Customization**
+# **Plugin Customization**
 1) Exploit Logging - Saves all exploits to a separate file.
 2) Per World Exploit Protection - Disable IllegalStack checks in specified worlds.
 3) In Game Notifications - Send a notification to your staff|players whenever an exploit is detected.
 4) Configure / Translate almost every message sent by IllegalStack in messages.yml
 
-**1.14 Protections:**
+# **1.14 Protections:**
  
 1. Prevents the Silk Touch Book Exploit.
 2. Prevents the food dupe</LI>
@@ -15,15 +15,15 @@ Illegal Stack offers the following features and protections:
    * zombie villager cure exploit.
    * broken restock timer exploit.
 
-**1.13 Protections:**
+# **1.13 Protections:**
 1. Prevents villager swim exploit.
 2. Prevents an exploit that allowed the creation of fireworks with an excessive number of effects.
 
-**1.12 Protections:**
+# **1.12 Protections:**
 1. Prevents the recipe book dupe.
 2. Prevents the item frame / piston dupe.
    
-**Protections affecting ALL versions of spigot/minecraft:**
+# **Protections affecting ALL versions of spigot/minecraft:**
 1. End and Nether portal duping methods.
 2. Oversized Chunk Saving exploit with signs and books.
 3. Prevents pistons from being able to glitch minecarts inside solid blocks.
@@ -43,7 +43,8 @@ Illegal Stack offers the following features and protections:
 8. Prevents auto clicker fishing and detects fishing mods.
 9. Prevents tnt dupers requiring indrect block power.
 
-**Multi Version Protections (may not be active in ALL server versions but not specific to a single version)**
+# **Multi Version Protections: **
+_**(may not be active in ALL server versions but not specific to a single version)**_
 1. Prevents Players From Destroying Bedrock
 2. Prevents dupes involving mobs which have chests
 3. Prevents the hopper across unloaded chunks dupe.
@@ -51,8 +52,8 @@ Illegal Stack offers the following features and protections:
 5. Prevents zero tick exploits.
 6. Prevents rail/carpet dupers.
 
-**User Requested / Less Common Protections: **
-# (Most of the following are not needed for most users of this plugin, they are very special case use.) Please don't turn these on just because they're off, again it is quite rare you will ever need to turn them on.
+# **User Requested / Less Common Protections: **
+_**(Most of the following are not needed for most users of this plugin, they are very special case use.) Please don't turn these on just because they're off, again it is quite rare you will ever need to turn them on. **_
 
 1) Ability to remove items from players/inventories based on their name.
 2) Ability to remove items from players/inventories based on their lore.
