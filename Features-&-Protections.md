@@ -8,7 +8,7 @@ Illegal Stack offers the following features and protections:
 
 # **1.14 Protections:**
  
-1. Prevents the Silk Touch Book Exploit.
+1. <A href="https://github.com/dniym/IllegalStack/wiki/SilkTouchBookExploit">Prevents the Silk Touch Book Exploit</a>.
 2. Prevents the food dupe</LI>
 3. Prevents villager trade exploits
    * Workstation replacement exploit.
