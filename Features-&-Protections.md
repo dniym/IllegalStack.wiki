@@ -8,10 +8,10 @@ Illegal Stack offers the following features and protections:
 
 # **1.14 Protections:**
  
-1. <A href="https://github.com/dniym/IllegalStack/wiki/SilkTouchBookExploit">Prevents the Silk Touch Book Exploit</a>.
+1. <A href="https://github.com/dniym/IllegalStack/wiki/SilkTouchBookExploit">Prevents the Silk Touch Book Exploit</a>
 2. <A href="https://github.com/dniym/IllegalStack/wiki/PreventFoodDupe">Prevents the food dupe</a></LI>
 3. Prevents villager trade exploits
-   * Workstation replacement exploit.
+   * <A href="https://github.com/dniym/IllegalStack/wiki/VillagerTradeCheesing">Workstation replacement exploit</a>.
    * zombie villager cure exploit.
    * broken restock timer exploit.
 
