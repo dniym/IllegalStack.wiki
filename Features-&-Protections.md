@@ -39,14 +39,13 @@ Illegal Stack offers the following features and protections:
    * Allows the removal of specific item types from players/inventories (eg bedrock)
    * destroys overstacked items found in hoppers.
 6. <A href="https://github.com/dniym/IllegalStack/wiki/BlockPlayersAboveNether">Block Players above the nether.</A>
-7. <A href="https://github.com/dniym/IllegalStack/wiki/PreventBedrockDestruction">Prevent's players from being able to destroy bedrock.</a>
-8. <A href="https://github.com/dniym/IllegalStack/wiki/FishingExploits">Prevents auto clicker fishing and detects fishing mods.</a>
-9. <A href="https://github.com/dniym/IllegalStack/wiki/PreventIndirectTNTPowerDupe">Prevents tnt dupers requiring indrect block power.</a>
+7. <A href="https://github.com/dniym/IllegalStack/wiki/FishingExploits">Prevents auto clicker fishing and detects fishing mods.</a>
+8. <A href="https://github.com/dniym/IllegalStack/wiki/PreventIndirectTNTPowerDupe">Prevents tnt dupers requiring indrect block power.</a>
 
 # **Multi Version Protections: **
 _**(may not be active in ALL server versions but not specific to a single version)**_
-1. Prevents Players From Destroying Bedrock
-2. Prevents dupes involving mobs which have chests
+1. <A href="https://github.com/dniym/IllegalStack/wiki/PreventBedrockDestruction">Prevent's players from being able to destroy bedrock.</a>
+2. <A href="https://github.com/dniym/IllegalStack/wiki/DisableChestsOnMobs">Prevents dupes involving mobs which have chests</a>
 3. Prevents the hopper across unloaded chunks dupe.
 4. Prevents players from putting shulker boxes inside other shulker boxes.
 5. Prevents zero tick exploits.
