@@ -32,7 +32,7 @@ Illegal Stack offers the following features and protections:
    * MCMMO
    * Slimefun
    * EpicRename
-5. Removes or Fixes items with an amount that is larger than the vanilla stack size.
+5. <A href="https://github.com/dniym/IllegalStack/wiki/RemoveOverstackedItems">Removes or Fixes items with an amount that is larger than the vanilla stack size.</A>
    * allows for users with a permission to bypass this check.
    * allows admins to bypass this check.
    * option to blacklist or whitelist items.
