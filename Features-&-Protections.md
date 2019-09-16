@@ -41,7 +41,7 @@ Illegal Stack offers the following features and protections:
 6. <A href="https://github.com/dniym/IllegalStack/wiki/BlockPlayersAboveNether">Block Players above the nether.</A>
 7. <A href="https://github.com/dniym/IllegalStack/wiki/PreventBedrockDestruction">Prevent's players from being able to destroy bedrock.</a>
 8. <A href="https://github.com/dniym/IllegalStack/wiki/FishingExploits">Prevents auto clicker fishing and detects fishing mods.</a>
-9. Prevents tnt dupers requiring indrect block power.
+9. <A href="https://github.com/dniym/IllegalStack/wiki/PreventIndirectTNTPowerDupe">Prevents tnt dupers requiring indrect block power.</a>
 
 # **Multi Version Protections: **
 _**(may not be active in ALL server versions but not specific to a single version)**_
