@@ -14,4 +14,4 @@ I try to act on reports of new exploits, bugs, suggestions etc as quickly as hum
 
 ***
 
-IllegalStack is a free plugin, but if you feel like sending a donation my way you can send one via paypal <a href="https://www.paypal.me/raenrismama"> here </a>
+IllegalStack is a free plugin, however; if you feel like sending a donation my way you can send one via paypal <a href="https://www.paypal.me/raenrismama"> here </a>
