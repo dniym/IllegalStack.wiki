@@ -1,8 +1,8 @@
 <div class="faqlist">
   <ol>
   <r:children:each>
-    <li><a href="#<r:slug />"><r:title /></a></li>
-    <li><a href="#How-do-I-edit-the-configuration"><r:title /></a></li>
+    <li><a href="#<r:slug />">FAQ Index<r:title /></a></li>
+    <li><a href="#How-do-I-edit-the-configuration">Config Editor<r:title /></a></li>
   </r:children:each>
   </ol>
 </div>
