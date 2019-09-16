@@ -1,7 +1,7 @@
 Illegal Stack offers the following features and protections:
 
 # **Plugin Customization**
-1) Exploit Logging - Saves all exploits to a separate file.
+1) <a href="https://github.com/dniym/IllegalStack/wiki/Exploit-Logging">Exploit Logging</a> - Saves all exploits to a separate file.
 2) Per World Exploit Protection - Disable IllegalStack checks in specified worlds.
 3) In Game Notifications - Send a notification to your staff|players whenever an exploit is detected.
 4) Configure / Translate almost every message sent by IllegalStack in messages.yml
