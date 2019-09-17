@@ -15,3 +15,4 @@ To enable / disable this protection use the following command: **/istack toggle 
 
 ***
 * **<A href="https://github.com/dniym/IllegalStack/wiki/EnchantedItemWhiteList">EnchantedItemWhiteList</a>** - Will skip fixing any item exactly matching the type,name and lore.
+* **<A href="https://github.com/dniym/IllegalStack/wiki/OnlyFunctionInWorlds">OnlyFunctionInWorlds</a>** - Will ONLY check for IllegalEnchantments in the worlds listed, **if this list is empty** all worlds are checked by default.
