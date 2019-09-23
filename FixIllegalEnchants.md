@@ -1,5 +1,6 @@
 ## OFF BY DEFAULT - (Affects All Versions)
-Will correct any enchantment level found that is larger than vanilla minecraft allows, this option is OFF by default because there are currently no known exploits that allow for the creation of such items.   However; plugins do sometimes create ultra strong items, or if you've had an admin who used the /give command to create some really OP things then this option will remove those items.
+Will correct any enchantment level found that is larger than vanilla minecraft allows, this option is OFF by default because there are currently no known exploits that allow for the creation of such items.   However; plugins do sometimes create ultra strong items, or if you've had an admin who used the /give command to create some really OP things then this option will remove those items.    This protection can be bypassed by players with the **illegalstack.enchantbypass** permission, anyone given this permission will be able to possess an over enchanted/illegally enchanted item without having the enchantments removed.
+
 * Fixes any enchantment that has its level greater than the vanilla limits (Unbreaking 10 on a pickaxe), and reduces it to the highest vanilla allowed level.
 * Removes any enchantment found on an item that could not normally be put there (Damage_All on a stick, Infinity on a shovel)
 
@@ -16,4 +17,5 @@ To enable / disable this protection use the following command: **/istack toggle 
 ***
 * **<A href="https://github.com/dniym/IllegalStack/wiki/EnchantedItemWhiteList">EnchantedItemWhiteList</a>** - Will skip fixing any item exactly matching the type,name and lore.
 * **<A href="https://github.com/dniym/IllegalStack/wiki/OnlyFunctionInWorlds">OnlyFunctionInWorlds</a>** - Will ONLY check for IllegalEnchantments in the worlds listed, **if this list is empty** all worlds are checked by default.
-* **<A href="https://github.com/dniym/IllegalStack/wiki/AllowOpBypass">AllowOpBypass</a>** - If enabled Op's can create items with illegal enchantments without them being removed, if they are given to a regular player however the enchantments will still be fixed as usual.
+
+* **Permission Bypass** - Allow users with this permission _illegalstack.enchantbypass_ to have items that break the vanilla enchant limits (defaults to OP)
