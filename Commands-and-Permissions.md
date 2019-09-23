@@ -22,4 +22,8 @@
     description: Any player given this permission will be allowed to have specific 
       overstacked whitelisted items (GroupStack[ <MATERIAL_NAME1>,<MATERIAL_NAME2> ])
     default: op
+  illegalstack.enchantbypass:
+    description: Allows users with this perm to have items that break the vanilla enchant limits.
+    default: op
+
 ```
