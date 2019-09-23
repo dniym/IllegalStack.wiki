@@ -1,4 +1,5 @@
 # Welcome to the IllegalStack Wiki!  
+![](http://209.59.209.187/apoc/istack/IllegalStack.png)
 Please click on one of the following links to get more information about this plugin.
 
 <div class="faqlist">
