@@ -60,3 +60,4 @@ _**(Most of the following are not needed for most users of this plugin, they are
 4) <A href="https://github.com/dniym/IllegalStack/wiki/BlockBadItemsFromCreativeTab">Ability to prevent players with access to /gmc from bringing in items from single player worlds via the creative tab.</a> (Requires protocollib and sometimes does not work well with paper.)
 5) <A href="https://github.com/dniym/IllegalStack/wiki/PreventZombieItemPickup">Ability to prevent zombies from ever picking up items.</a>  (old drowned dupe)
 6) <A href="https://github.com/dniym/IllegalStack/wiki/ResetSpawnersOfType">Ability to reset spawners of a specific type to pig spawners</a> (when mined via silk touch)
+7) <A href="https://github.com/dniym/IllegalStack/wiki/DestroyInvalidShulkers">Ability to destroy shulkers with invalid meta data tags.</a> (REQUIRES [NBT API](https://www.spigotmc.org/resources/nbt-api.7939/) )
