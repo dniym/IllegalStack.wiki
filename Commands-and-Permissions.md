@@ -23,7 +23,7 @@
       overstacked whitelisted items (GroupStack[ <MATERIAL_NAME1>,<MATERIAL_NAME2> ])
     default: op
   illegalstack.enchantbypass:
-    description: Allows users with this perm to have items that break the vanilla enchant limits.
+    description: Allows users with this perm to have items that break the vanilla enchant limits  NOTE: Requires the following option to be turned on in the config:  Exploits.Enchants.AllowBypass: true.
     default: op
 
 ```
