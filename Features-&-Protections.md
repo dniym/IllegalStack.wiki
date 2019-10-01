@@ -61,3 +61,4 @@ _**(Most of the following are not needed for most users of this plugin, they are
 5) <A href="https://github.com/dniym/IllegalStack/wiki/PreventZombieItemPickup">Ability to prevent zombies from ever picking up items.</a>  (old drowned dupe)
 6) <A href="https://github.com/dniym/IllegalStack/wiki/ResetSpawnersOfType">Ability to reset spawners of a specific type to pig spawners</a> (when mined via silk touch)
 7) <A href="https://github.com/dniym/IllegalStack/wiki/DestroyInvalidShulkers">Ability to destroy shulkers with invalid meta data tags.</a> (REQUIRES [NBT API](https://www.spigotmc.org/resources/nbt-api.7939/) )
+7) <A href="https://github.com/dniym/IllegalStack/wiki/PreventRNGEnchant"> Prevents an exploit that allowed players to crack the random enchantment seed, allowing them to pick exactly which enchantments they want on an item. </a>
