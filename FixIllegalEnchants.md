@@ -19,3 +19,5 @@ To enable / disable this protection use the following command: **/istack toggle 
 * **<A href="https://github.com/dniym/IllegalStack/wiki/OnlyFunctionInWorlds">OnlyFunctionInWorlds</a>** - Will ONLY check for IllegalEnchantments in the worlds listed, **if this list is empty** all worlds are checked by default.
 
 * **<A href="https://github.com/dniym/IllegalStack/wiki/AllowBypass">AllowBypass</a>** - Allow users with this permission _illegalstack.enchantbypass_ to have items that break the vanilla enchant limits (defaults to OP).
+
+* **<A href="https://github.com/dniym/IllegalStack/wiki/CustomEnchantOverride">CustomEnchantOverride</a>** - Allows for adjusting of a given enchantments max level.  Meaning if you add Sharpness.10 to this list then only items with sharpness 11 and above will be removed.  *NOTE* this has no other affect on other enchants and does NOT allow for lowering max enchant values lower than vanilla levels.
