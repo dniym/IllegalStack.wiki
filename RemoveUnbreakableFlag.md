@@ -3,6 +3,8 @@ Will remove the Unbreakable flag from items held by players (unless they have th
 
 * /give @p minecraft:elytra 1 0 {ench:[{id:0,lvl:5},{id:34,lvl:1},{id:70,lvl:1}],display:{Name:"Infinite Flight"},Unbreakable:1}
 
+** Players with the illegalstack.enchantbypass permission will bypass this protection.
+
 ***
 To enable / disable this protection use the following command: **/istack toggle RemoveUnbreakableFlag**
 ***
