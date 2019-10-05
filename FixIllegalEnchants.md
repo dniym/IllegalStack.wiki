@@ -21,3 +21,7 @@ To enable / disable this protection use the following command: **/istack toggle 
 * **<A href="https://github.com/dniym/IllegalStack/wiki/AllowBypass">AllowBypass</a>** - Allow users with this permission _illegalstack.enchantbypass_ to have items that break the vanilla enchant limits (defaults to OP).
 
 * **<A href="https://github.com/dniym/IllegalStack/wiki/CustomEnchantOverride">CustomEnchantOverride</a>** - Allows for adjusting of a given enchantments max level.  Meaning if you add Sharpness.10 to this list then only items with sharpness 11 and above will be removed.  *NOTE* this has no other affect on other enchants and does NOT allow for lowering max enchant values lower than vanilla levels.
+
+* **<A href="https://github.com/dniym/IllegalStack/wiki/RemoveUnbreakableFlag">RemoveUnbreakableFlag</a>** - Will remove the Unbreakable flag from items held by players (unless they have the bypass permission).   **NOTE** this protection can be turned on WITHOUT fixIllegalEnchantments being turned on.
+
+* **<A href="https://github.com/dniym/IllegalStack/wiki/RemoveCustomAttributes">RemoveCustomAttributes</a>** - Will remove ALL custom attributes found on items held by players (unless they have the bypass permission).  This is useful for getting rid of sticks with +1000 damage or insta death helmets that have been previously cheated in.  *NOTE*  If you're running < 1.13 this protection requires NbtAPI 2.0.0+   *Note2* this protection can be turned on WITHOUT fixIllegalEnchantments being turned on.
