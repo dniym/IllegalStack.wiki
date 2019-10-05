@@ -13,7 +13,7 @@ Super Speedy Boots - Boots that give a large speed increase when worn.  If you i
 * /give @p leather_boots 1 0 {display:{Name:"Super Speedy Boots",color:36095},AttributeModifiers:[{Slot:"feet",AttributeName:"generic.movementSpeed",Name:"generic.movementSpeed",Amount:0.25,Operation:0,UUIDMost:28954,UUIDLeast:24220}],ench:[{id:2,lvl:255},{id:8,lvl:255}],Unbreakable:1}
 
 
-* *NOTE*  If you're running < 1.13 this protection requires NbtAPI 2.0.0+ for 1.13+ no other plugins are needed to check attributes.
+* *NOTE*  If you're running < 1.13 this protection requires [NBT API](https://www.spigotmc.org/resources/nbt-api.7939/) otherwise, for 1.13+ no other plugins are needed to check attributes.
 
 ** Players with the illegalstack.enchantbypass permission will bypass this protection.
 ***
