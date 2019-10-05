@@ -27,7 +27,7 @@ Illegal Stack offers the following features and protections:
 1. <A href="https://github.com/dniym/IllegalStack/wiki/BlockNonPlayersInEndPortal">End</a> and <A href="https://github.com/dniym/IllegalStack/wiki/BlockNonPlayersInNetherPortal">Nether</a> portal duping methods.
 2. <A href="https://github.com/dniym/IllegalStack/wiki/RemoveBooksNotMatchingCharset">Oversized Chunk Saving exploit with signs and books.</a>
 3. <A href="https://github.com/dniym/IllegalStack/wiki/PreventMinecartGlitch">Prevents pistons from being able to glitch minecarts inside solid blocks.</a>
-4. <A href="https://github.com/dniym/IllegalStack/wiki/FixIllegalEnchants">Fixes items with non vanilla enchantment levels.</A>
+4. <A href="https://github.com/dniym/IllegalStack/wiki/FixIllegalEnchants">Fixes items with non vanilla enchantment levels, bad attribute modifiers and more.</A>
    * (Supports several major 3rd party plugins that break this rule.)
    * MCMMO
    * Slimefun
@@ -51,7 +51,7 @@ _**(may not be active in ALL server versions but not specific to a single versio
 4. <A href="https://github.com/dniym/IllegalStack/wiki/PreventNestedShulkers">Prevents players from putting shulker boxes inside other shulker boxes.
 5. <A href="https://github.com/dniym/IllegalStack/wiki/PreventCactusDupe">Prevents zero tick exploits.</a>
 6. <A href="https://github.com/dniym/IllegalStack/wiki/PreventRailDupe">Prevents rail/carpet dupers.</a>
-
+7. <A href="https://github.com/dniym/IllegalStack/wiki/PreventInvalidPotions">Prevents regular players from having non-obtainable potions.</a>
 # **User Requested / Less Common Protections: **
 _**(Most of the following are not needed for most users of this plugin, they are very special case use.) Please don't turn these on just because they're off, again it is quite rare you will ever need to turn them on. **_
 
