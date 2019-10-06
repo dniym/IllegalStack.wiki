@@ -7,6 +7,7 @@
     <li><a href="https://github.com/dniym/IllegalStack/wiki/Setup-and-Configuration">Plugin Setup<r:title /></a></li>
     <li><a href="https://github.com/dniym/IllegalStack/wiki/How-do-I-edit-the-configuration%3F">Configuration<r:title /></a></li>
     <li><a href="https://github.com/dniym/IllegalStack/wiki/Commands-and-Permissions">Commands and Permissions</a></li>
+    <li><a href="https://github.com/dniym/IllegalStack/wiki/Messages.yml">In Game Message Config</a></li>
   </r:children:each>
 
   </ol>
