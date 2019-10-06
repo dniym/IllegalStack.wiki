@@ -60,6 +60,12 @@ IllegalStackOnClick: 'Illegal stack of items removed: ~item~ (~amount~) from pla
   ~name~ on click in inventory.'
 IllegalStackShorten: 'Fixed an illegal stack of: ~item~ (~amount~) triggered by player:
   ~name~.'
+InvalidPotionRemoved: Removed invalid potion from ~name~ had the following effects: ~effects~
+UnbreakableItemCleared: Removed Unbreakable flag from ~item~ found on player ~name~
+CustomAttribsRemoved: Removed Custom Attributes on ~item~ held by ~name~ (~attributes~)
+GlideActivateMaxBuild: Prevented ~name~ from activating an elytra while above the max build height. @
+GlideAboveMaxBuild: Player ~name~ was using an elytra above the max build height, disabling glide. @
+
 PlayerDisabledBookMsg: Â§cSorry but player book editing is disabled on this server!
 PlayerKickMsgFishing: Â§cAuto Clicker Fishing is not allowed on this server!
 PlayerKickMsgFishMod: Â§cAttention! it looks like you may be using an Auto Fishing
