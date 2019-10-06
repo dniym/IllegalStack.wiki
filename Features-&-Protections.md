@@ -43,6 +43,7 @@ Illegal Stack offers the following features and protections:
 8. <A href="https://github.com/dniym/IllegalStack/wiki/PreventIndirectTNTPowerDupe">Prevents tnt dupers requiring indrect block power.</a>
 9. <A href="https://github.com/dniym/IllegalStack/wiki/BlockLoopedDroppers">Prevents hopper + dropper/dispenser dupes.</a>
 10.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventRNGEnchant"> Prevents the RNG Enchant Exploit</a>
+
 # **Multi Version Protections: **
 _**(may not be active in ALL server versions but not specific to a single version)**_
 1. <A href="https://github.com/dniym/IllegalStack/wiki/PreventBedrockDestruction">Prevent's players from being able to destroy bedrock.</a>
@@ -52,6 +53,8 @@ _**(may not be active in ALL server versions but not specific to a single versio
 5. <A href="https://github.com/dniym/IllegalStack/wiki/PreventCactusDupe">Prevents zero tick exploits.</a>
 6. <A href="https://github.com/dniym/IllegalStack/wiki/PreventRailDupe">Prevents rail/carpet dupers.</a>
 7. <A href="https://github.com/dniym/IllegalStack/wiki/PreventInvalidPotions">Prevents regular players from having non-obtainable potions.</a>
+8. <A href="https://github.com/dniym/IllegalStack/wiki/PreventInfiniteElytraFlight">Prevents the  no-rocket elytra boost glitch</a>
+
 # **User Requested / Less Common Protections: **
 _**(Most of the following are not needed for most users of this plugin, they are very special case use.) Please don't turn these on just because they're off, again it is quite rare you will ever need to turn them on. **_
 
