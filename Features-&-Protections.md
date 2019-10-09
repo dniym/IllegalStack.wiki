@@ -54,7 +54,7 @@ _**(may not be active in ALL server versions but not specific to a single versio
 6. <A href="https://github.com/dniym/IllegalStack/wiki/PreventRailDupe">Prevents rail/carpet dupers.</a>
 7. <A href="https://github.com/dniym/IllegalStack/wiki/PreventInvalidPotions">Prevents regular players from having non-obtainable potions.</a>
 8. <A href="https://github.com/dniym/IllegalStack/wiki/PreventInfiniteElytraFlight">Prevents the  no-rocket elytra boost glitch</a>
-
+9. <A href="https://github.com/dniym/IllegalStack/wiki/PreventPreventItemSwapLagExploit">Prevents the rapid item swap lag exploit.</a>
 # **User Requested / Less Common Protections: **
 _**(Most of the following are not needed for most users of this plugin, they are very special case use.) Please don't turn these on just because they're off, again it is quite rare you will ever need to turn them on. **_
 
