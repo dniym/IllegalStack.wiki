@@ -65,6 +65,8 @@ UnbreakableItemCleared: Removed Unbreakable flag from ~item~ found on player ~na
 CustomAttribsRemoved: Removed Custom Attributes on ~item~ held by ~name~ (~attributes~)
 GlideActivateMaxBuild: Prevented ~name~ from activating an elytra while above the max build height. @
 GlideAboveMaxBuild: Player ~name~ was using an elytra above the max build height, disabling glide. @
+CorrectedPlayerLocation: (possible pearl glitch into block) Corrected an enderpearl teleport location for ~player~ @
+StoppedPushableArmorStand: Prevented an armor stand from being lifted straight up via a piston @
 
 PlayerDisabledBookMsg: Â§cSorry but player book editing is disabled on this server!
 PlayerKickMsgFishing: Â§cAuto Clicker Fishing is not allowed on this server!
