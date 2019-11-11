@@ -14,7 +14,9 @@ Illegal Stack offers the following features and protections:
    * <A href="https://github.com/dniym/IllegalStack/wiki/VillagerTradeCheesing">Workstation replacement exploit</a>.
    * <A href="https://github.com/dniym/IllegalStack/wiki/ZombieVillagerTransformChance">zombie villager cure exploit</a>.
    * <A href="https://github.com/dniym/IllegalStack/wiki/VillagerRestockTime">broken restock timer exploit</a>.
-
+4. Prevents Entity Related Lag Exploits
+   * <A href="https://github.com/dniym/IllegalStack/wiki/PreventVibratingBlocks">Vibrating Block Exploit</a>.
+   * <A href="https://github.com/dniym/IllegalStack/wiki/PreventProjectileExploit">Projectiles & Water Exploit</a>.
 # **1.13 Protections:**
 1. <A href="https://github.com/dniym/IllegalStack/wiki/PreventVillagerSwimExploit">Prevents villager swim exploit.</a>
 2. <A href="https://github.com/dniym/IllegalStack/wiki/PreventExcessiveFireworkExploit">Excessive firework exploit.</a>
