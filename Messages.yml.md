@@ -67,6 +67,7 @@ GlideActivateMaxBuild: Prevented ~name~ from activating an elytra while above th
 GlideAboveMaxBuild: Player ~name~ was using an elytra above the max build height, disabling glide. @
 CorrectedPlayerLocation: (possible pearl glitch into block) Corrected an enderpearl teleport location for ~player~ @
 StoppedPushableArmorStand: Prevented an armor stand from being lifted straight up via a piston @
+StoppedPushableEndCrystal: Prevented an end crystal from being pushed into another end crystal @
 
 PlayerDisabledBookMsg: Â§cSorry but player book editing is disabled on this server!
 PlayerKickMsgFishing: Â§cAuto Clicker Fishing is not allowed on this server!
@@ -78,6 +79,9 @@ PlayerCMIShulkerNest: Â§cSorry you can not put a shulker into another shulker!
 PlayerDisabledHorseChestMsg: Â§cSorry, chests on horses, llamas, mules etc are disabled!
 PlayerNearbyNotification: a nearby exploit was detected ~prot~
 PlayerNetherBlock: Â§cSorry ~name~ players are not allowed on top of the nether!
+PlayerEnchantBlocked: Â§cSorry ~name~ Enchanting this item is not permitted.
+PlayerRepairBlocked: Â§cSorry ~name~ Repairing this item is not permitted.
+
 StaffMsgSpawnerReset: A ~type~ spawner was reset to a pig spawner when broken by ~name~
   @
 StaffMsgCreativeBlock: ~name~ was prevented from loading in an illegal item via the
