@@ -67,7 +67,7 @@ GlideActivateMaxBuild: Prevented ~name~ from activating an elytra while above th
 GlideAboveMaxBuild: Player ~name~ was using an elytra above the max build height, disabling glide. @
 CorrectedPlayerLocation: (possible pearl glitch into block) Corrected an enderpearl teleport location for ~player~ @
 StoppedPushableArmorStand: Prevented an armor stand from being lifted straight up via a piston @
-StoppedPushableEndCrystal: Prevented an end crystal from being pushed into another end crystal @
+StoppedPushableEntity: Prevented an entity (armor stand/end crystal/minecart) from being pushed into another entity @
 
 PlayerDisabledBookMsg: Â§cSorry but player book editing is disabled on this server!
 PlayerKickMsgFishing: Â§cAuto Clicker Fishing is not allowed on this server!
