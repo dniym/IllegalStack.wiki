@@ -6,17 +6,20 @@ Illegal Stack offers the following features and protections:
 3) <a href="https://github.com/dniym/IllegalStack/wiki/InGameNotifications">In Game Notifications</a> - Send a notification to your staff|players whenever an exploit is detected.
 4) Configure / Translate almost every message sent by IllegalStack in <a href="https://github.com/dniym/IllegalStack/wiki/Messages.yml">messages.yml</a>
 5) <a href="https://github.com/dniym/IllegalStack/wiki/ItemScanDelay.yml">Item Scan Delay</a> - Adjust the delay between item scans (warning increasing this value too much may allow items to be missed in player inventories!) 
+
+# **1.15 / 1.14 Protections **
+1. Prevents villager trade exploits
+   * <A href="https://github.com/dniym/IllegalStack/wiki/VillagerTradeCheesing">Workstation replacement exploit</a>.
+   * <A href="https://github.com/dniym/IllegalStack/wiki/ZombieVillagerTransformChance">zombie villager cure exploit</a>.
+   * <A href="https://github.com/dniym/IllegalStack/wiki/VillagerRestockTime">broken restock timer exploit</a>.
+2. Prevents Entity Related Lag Exploits
+   * <A href="https://github.com/dniym/IllegalStack/wiki/PreventVibratingBlocks">Vibrating Block Exploit</a>.
+   * <A href="https://github.com/dniym/IllegalStack/wiki/PreventProjectileExploit">Projectiles & Water Exploit</a>.
+
 # **1.14 Protections:**
  
 1. <A href="https://github.com/dniym/IllegalStack/wiki/SilkTouchBookExploit">Prevents the Silk Touch Book Exploit</a>
 2. <A href="https://github.com/dniym/IllegalStack/wiki/PreventFoodDupe">Prevents the food dupe</a></LI>
-3. Prevents villager trade exploits
-   * <A href="https://github.com/dniym/IllegalStack/wiki/VillagerTradeCheesing">Workstation replacement exploit</a>.
-   * <A href="https://github.com/dniym/IllegalStack/wiki/ZombieVillagerTransformChance">zombie villager cure exploit</a>.
-   * <A href="https://github.com/dniym/IllegalStack/wiki/VillagerRestockTime">broken restock timer exploit</a>.
-4. Prevents Entity Related Lag Exploits
-   * <A href="https://github.com/dniym/IllegalStack/wiki/PreventVibratingBlocks">Vibrating Block Exploit</a>.
-   * <A href="https://github.com/dniym/IllegalStack/wiki/PreventProjectileExploit">Projectiles & Water Exploit</a>.
 # **1.13 Protections:**
 1. <A href="https://github.com/dniym/IllegalStack/wiki/PreventVillagerSwimExploit">Prevents villager swim exploit.</a>
 2. <A href="https://github.com/dniym/IllegalStack/wiki/PreventExcessiveFireworkExploit">Excessive firework exploit.</a>
