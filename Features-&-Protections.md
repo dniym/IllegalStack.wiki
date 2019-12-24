@@ -5,7 +5,7 @@ Illegal Stack offers the following features and protections:
 2) <a href="https://github.com/dniym/IllegalStack/wiki/DisableInWorlds">Disable in Worlds</a> - Disable IllegalStack checks in specified worlds.
 3) <a href="https://github.com/dniym/IllegalStack/wiki/InGameNotifications">In Game Notifications</a> - Send a notification to your staff|players whenever an exploit is detected.
 4) Configure / Translate almost every message sent by IllegalStack in <a href="https://github.com/dniym/IllegalStack/wiki/Messages.yml">messages.yml</a>
-
+5) <a href="https://github.com/dniym/IllegalStack/wiki/ItemScanDelay.yml">Item Scan Delay</a> - Adjust the delay between item scans (warning increasing this value too much may allow items to be missed in player inventories!) 
 # **1.14 Protections:**
  
 1. <A href="https://github.com/dniym/IllegalStack/wiki/SilkTouchBookExploit">Prevents the Silk Touch Book Exploit</a>
