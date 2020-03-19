@@ -7,6 +7,9 @@ Illegal Stack offers the following features and protections:
 4) Configure / Translate almost every message sent by IllegalStack in <a href="https://github.com/dniym/IllegalStack/wiki/Messages.yml">messages.yml</a>
 5) <a href="https://github.com/dniym/IllegalStack/wiki/ItemScanDelay.yml">Item Scan Delay</a> - Adjust the delay between item scans (warning increasing this value too much may allow items to be missed in player inventories!) 
 
+# **1.15 ONLY Protections **
+1. Prevents the tripwire dupe
+   * <A href="https://github.com/dniym/IllegalStack/wiki/PreventTripwireDupe">Tripwire Dupe Exploit</a>.
 # **1.15 / 1.14 Protections **
 1. Prevents villager trade exploits
    * <A href="https://github.com/dniym/IllegalStack/wiki/VillagerTradeCheesing">Workstation replacement exploit</a>.
@@ -73,3 +76,4 @@ _**(Most of the following are not needed for most users of this plugin, they are
 5) <A href="https://github.com/dniym/IllegalStack/wiki/PreventZombieItemPickup">Ability to prevent zombies from ever picking up items.</a>  (old drowned dupe)
 6) <A href="https://github.com/dniym/IllegalStack/wiki/ResetSpawnersOfType">Ability to reset spawners of a specific type to pig spawners</a> (when mined via silk touch)
 7) <A href="https://github.com/dniym/IllegalStack/wiki/DestroyInvalidShulkers">Ability to destroy shulkers with invalid meta data tags.</a> (REQUIRES [NBT API](https://www.spigotmc.org/resources/nbt-api.7939/) )
+8) <A href="https://github.com/dniym/IllegalStack/wiki/RemoveAllRenamedItems">Will remove any item that has been renamed via an anvil or /give command unless the player has the IllegalStack.RenameBypass permission</a>
