@@ -52,6 +52,7 @@ Illegal Stack offers the following features and protections:
 9. <A href="https://github.com/dniym/IllegalStack/wiki/BlockLoopedDroppers">Prevents hopper + dropper/dispenser dupes.</a>
 10.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventRNGEnchant"> Prevents the RNG Enchant Exploit</a>
 11.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventPearlGlassPhasing"> Prevents players from using enderpearls to phase through glass blocks.</a>
+12.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventCommandsInBed"> Prevents players from using commands while sleeping in a bed.</a>
 
 # **Multi Version Protections: **
 _**(may not be active in ALL server versions but not specific to a single version)**_
