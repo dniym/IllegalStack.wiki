@@ -1,4 +1,6 @@
 The messages.yml file is located in **/plugins/IllegalStack/messages.yml** and can be used to change almost all messages sent by the plugin to your chosen layout/language/format, the messages file does support color codes however if you edit any values it is suggested to wrap the value in single quotes ' '  like the very first option listed in the file.
+
+Translation to Espanol -> https://github.com/dniym/IllegalStack/wiki/MessagesSP.yml
 ```
 Several placeholders are used to send data to the messages, you'll want to keep these in the messages regardless of your changes in most cases.
 
