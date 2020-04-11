@@ -1,4 +1,4 @@
-PluginPrefix: '&1[&dPlugin Anti-Glitchs] -'
+`PluginPrefix: '&1[&dPlugin Anti-Glitchs] -'
 ChestRemoved: eliminado un cofre de ~entity~ @
 ChestPrevented: No se ha dejado al jugador ~player~ poner un cofre en ~entity~ @
 BookRemoved: 'encontrada un libro con caracteres que no coinciden con el carácter específico
@@ -114,4 +114,4 @@ StaffEnchantNotFixed: El plugin Anti-Glitchs no ha encontrado ningún encantamie
 IllegalEnchantLevel: '§aArreglado nivel de encantamiento ~enchant~.(~lvl~) en el objeto ~item~ encontrado
   en el jugador: ~player~'
 IllegalEnchantType: '§aNo se pudo arreglar el encantamiento ~enchant~.(~lvl~) en el objeto ~item~ encontrado
-  en el jugador: ~player~ ¡este encantamiento no es válido para este tipo de objeto!'
+  en el jugador: ~player~ ¡este encantamiento no es válido para este tipo de objeto!'`
