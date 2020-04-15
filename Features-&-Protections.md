@@ -53,7 +53,7 @@ Illegal Stack offers the following features and protections:
 10.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventRNGEnchant"> Prevents the RNG Enchant Exploit</a>
 11.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventPearlGlassPhasing"> Prevents players from using enderpearls to phase through glass blocks.</a>
 12.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventCommandsInBed"> Prevents players from using commands while sleeping in a bed.</a>
-13.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventPortalTraps"> Sick of players getting stuck in nether portals and never being able to escape without admin help?   IllegalStack will check for trapped portals when a player logs in, if there's no valid exit from the portal the portal will be broken allowing the player to mine their way out or teleport to /home or /spawn .</a>
+13.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventPortalTraps"> Breaks nether portals that are blocked up used to trap other players upon login.</a>
 
 
 # **Multi Version Protections: **
