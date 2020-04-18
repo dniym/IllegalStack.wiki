@@ -69,6 +69,7 @@ _**(may not be active in ALL server versions but not specific to a single versio
 9. <A href="https://github.com/dniym/IllegalStack/wiki/PreventPreventItemSwapLagExploit">Prevents the rapid item swap lag exploit.</a>
 10. <A href="https://github.com/dniym/IllegalStack/wiki/PreventArmorStandLagMachine">Prevents ArmorStand/Piston Lag machines</a>
 11. <A href="https://github.com/dniym/IllegalStack/wiki/PreventEndCrystalLagMachine">Prevents End Crystal / Piston Lag machines</a>
+12. <A href="https://github.com/dniym/IllegalStack/wiki/PreventEndGatewayCrashExploit">Prevents players from crashing the server with an end gateway and vehicles such as a boat.
 # **User Requested / Less Common Protections: **
 _**(Most of the following are not needed for most users of this plugin, they are very special case use.) Please don't turn these on just because they're off, again it is quite rare you will ever need to turn them on. **_
 
