@@ -3,8 +3,9 @@ I get this is no where near a proper API, however I haven't had anyone express a
 
 ***
 
-`
-*-NoRepair ->  Any item with this nbt tag will be blocked from repairs in the anvil.
-*-NoEnchant -> Any item with this nbt tag will be blocked from further enchants on the enchanting table.
 
-`
+NoRepair ->  Any item with this nbt tag will be blocked from repairs in the anvil.
+
+NoEnchant -> Any item with this nbt tag will be blocked from further enchants on the enchanting table.
+
+
