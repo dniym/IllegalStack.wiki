@@ -54,7 +54,7 @@ Illegal Stack offers the following features and protections:
 11.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventPearlGlassPhasing"> Prevents players from using enderpearls to phase through glass blocks.</a>
 12.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventCommandsInBed"> Prevents players from using commands while sleeping in a bed.</a>
 13.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventPortalTraps"> Breaks nether portals that are blocked up used to trap other players upon login.</a>
-
+14.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventLootingExploit"> Prevents players from using an item enchanted with looting in their offhand from getting looting bonus' with a bow or other non enchanted weapon.</a>
 
 # **Multi Version Protections: **
 _**(may not be active in ALL server versions but not specific to a single version)**_
