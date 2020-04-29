@@ -1,6 +1,6 @@
 ## ON BY DEFAULT - Affects ALL Versions w/ End Portals
 This setting prevents non player entities from traveling through the end portal (typically horses and donkeys but includes any entity that has an inventory). This exploit is used to duplicate the contents of a entities inventory by killing them just as they enter the portal, this setting also defeats sand / falling block dupers.
--
+
 As of version 2.1.2a upon killing the ender dragon, any non-player entities found in the fountain location will be launched out to prevent them from being lost when the portal respawns.   This protection lasts for approximately 30 seconds to allow the dragon to die and the standard portal protection to kick in.
 
 * Youtube demonstration video: https://youtu.be/H9UWGfg-Y1E
