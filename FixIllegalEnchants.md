@@ -9,6 +9,7 @@ This protection has detection for the following 3rd party plugins:
 * McMMO
 * SlimeFun
 * EpicRename
+* SaberFactions
 # -
 This protection ONLY functions if turned on, and can usually safely be left off.   However it can detect what would be otherwise Illegal Enchantments on items created by these plugins and it will ignore them without you ever needing to do anything.
 ***
