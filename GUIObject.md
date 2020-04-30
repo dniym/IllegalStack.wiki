@@ -1,4 +1,5 @@
-`/* Example Custom GUI Object
++
+/* Example Custom GUI Object
  * I borrowed this code from the spigot wiki there are many advantages to doing this vs using the plain old inventory object from bukkit.
  * https://www.spigotmc.org/wiki/creating-a-gui-inventory/
  * 
@@ -96,4 +97,4 @@ public class GuiObject implements InventoryHolder, Listener
 		p.sendMessage("You clicked at slot " + e.getRawSlot());
 	}
 
-}`
+}+
