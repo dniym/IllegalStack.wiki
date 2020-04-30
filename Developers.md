@@ -8,4 +8,5 @@ NoRepair ->  Any item with this nbt tag will be blocked from repairs in the anvi
 
 NoEnchant -> Any item with this nbt tag will be blocked from further enchants on the enchanting table.
 
-
+If you are a plugin developer looking to make your GUI that may break the vanilla stack limits, or enchantment limits then please consider creating a custom inventory object that extends InventoryHolder.
+<A href=https://github.com/dniym/IllegalStack/wiki/GUIObject> Click here for code! </a>
