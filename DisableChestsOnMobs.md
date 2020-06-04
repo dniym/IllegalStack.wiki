@@ -6,4 +6,4 @@ Prevents players from using or adding chests to Llamas, Donkeys, Horses etc.  Us
 To enable / disable this protection use the following command: **/istack toggle DisableChestsOnMobs**
 
 ***
-This protection has no extra options.
+* <A href="https://github.com/dniym/IllegalStack/wiki/PunishForChestsOnMobs">PunishForChestsOnMobs</a> - If TRUE players will be punished for attempting to try and place chests on mobs over and over.
