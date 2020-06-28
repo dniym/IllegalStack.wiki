@@ -7,3 +7,5 @@ To enable / disable this protection use the following command: **/istack toggle 
 
 ***
 * <A href="https://github.com/dniym/IllegalStack/wiki/PunishForChestsOnMobs">PunishForChestsOnMobs</a> - If TRUE players will be punished for attempting to try and place chests on mobs over and over.
+
+* <A href="https://github.com/dniym/IllegalStack/wiki/DisableRidingExploitableMobs">DisableRidingExploitableMobs</a> - If true players will be blocked from riding / taming mobs that can equip chests.
