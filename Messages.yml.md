@@ -9,6 +9,7 @@ Several placeholders are used to send data to the messages, you'll want to keep 
 ~contents~ --> Contents of an item frame.
 ~removedblocks~ --> A list of blocks removed by a protection.
 ~item~ --> The item type affected by a protection.
+~vehicle~ --> The type/name of a vehicle an entity has mounted.
 ~amount~ --> The amount of a ~item~
 ~block~ -> the block type of a block.
 @ --> The location where a exploit happened.
@@ -19,6 +20,8 @@ Several placeholders are used to send data to the messages, you'll want to keep 
 ```
 ```
 PluginPrefix: '[IllegalStack] -'
+MinecartMount Prevented a ~entity~ from being able to mount a ~vehicle~ @
+PlayerDisabledRidingChestedMsg &cSorry, taming creatures that can carry chests is disabled!
 ChestRemoved: removed a chest from a ~entity~ @
 ChestPrevented: prevented ~player~ from putting a chest on a ~entity~ @
 BookRemoved: 'found a book with characters that do NOT match the specified character
