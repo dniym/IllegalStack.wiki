@@ -112,6 +112,9 @@ IllegalEnchantLevel: 'Â§aFixed Enchantment Level ~enchant~.(~lvl~) on ~item~ f
   on player: ~player~'
 IllegalEnchantType: 'Â§aCould not fix Enchantment ~enchant~.(~lvl~) on ~item~ found
   on player: ~player~ this enchantment is not valid for this item type!'
-IllegalStackUnstack: 'Unstacked an illegal stack of: ~item~ (~amount~) triggered by
-  player: ~name~.  ~lost~ items were unable to fit and lost.'
+HeadInsideSolidBlock: Stopped ~player~ 's head from being inside a solid block while in a ~vehicle~ @
+ItemTypeRemoved: Found a blacklisted item type: ~item~ in ~player~'s inventory, it has been removed
+CustomAttribsRemoved2: Removed ~item~ with Custom Attributes worn by ~name~ (~attributes~)
+GenericItemRemoval: ~item~ removed by protection ~protection~, found on source ~source~
+StaffMsgUnderNether: ~name~ has been killed for flying under the nether floor @
 ```
