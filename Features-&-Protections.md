@@ -59,6 +59,7 @@ Illegal Stack offers the following features and protections:
 14.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventLootingExploit"> Prevents players from using an item enchanted with looting in their offhand from getting looting bonus' with a bow or other non enchanted weapon.</a>
 15.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventEndPortalDestruction"> Prevents players from using dispensers / droppers from breaking end portals.</a>
 16.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventMinecartsInBoats"> Prevents minecarts from being able to mount boats, typically only possible with a hacked client used to dupe.
+17.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventLavaDupe"> Prevents players from using a dupe involving lava and a hopper/hopper minecart.
 
 # **Multi Version Protections: **
 _**(may not be active in ALL server versions but not specific to a single version)**_
