@@ -25,5 +25,7 @@
   illegalstack.enchantbypass:
     description: Allows users with this perm to have items that break the vanilla enchant limits  NOTE: Requires the following option to be turned on in the config:  Exploits.Enchants.AllowBypass: true.
     default: op
-
+  illegalstack.removeitemsoftypebypass:
+    description: Allows users with this perm to bypass the RemoveItemsOfType check.
+    default: false
 ```
