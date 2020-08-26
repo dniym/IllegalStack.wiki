@@ -117,4 +117,5 @@ ItemTypeRemoved: Found a blacklisted item type: ~item~ in ~player~'s inventory, 
 CustomAttribsRemoved2: Removed ~item~ with Custom Attributes worn by ~name~ (~attributes~)
 GenericItemRemoval: ~item~ removed by protection ~protection~, found on source ~source~
 StaffMsgUnderNether: ~name~ has been killed for flying under the nether floor @
+StaffMsgBedExplosion: Prevented a bed from being used as an explosive @,
 ```
