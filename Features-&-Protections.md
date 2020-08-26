@@ -91,4 +91,4 @@ _**(Most of the following are not needed for most users of this plugin, they are
 8) <A href="https://github.com/dniym/IllegalStack/wiki/RemoveAllRenamedItems">Will remove any item that has been renamed via an anvil or /give command unless the player has the IllegalStack.RenameBypass permission</a>
 9) <A href="https://github.com/dniym/IllegalStack/wiki/PreventHeadInsideBlock">Prevent players from using vehicles to glitch their heads inside blocks.</a>
 
-10 <A href="https://github.com/dniym/IllegalStack/wiki/IgnoreAllShulkerPlaceChecks">Forces the plugin to Ignore any shulker place event. This will disable removal of stacked items when a shulker is placed
+ 10 <A href="https://github.com/dniym/IllegalStack/wiki/IgnoreAllShulkerPlaceChecks">Forces the plugin to Ignore any shulker place event. This will disable removal of stacked items when a shulker is placed
