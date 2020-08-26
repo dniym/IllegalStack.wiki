@@ -7,6 +7,9 @@ Illegal Stack offers the following features and protections:
 4) Configure / Translate almost every message sent by IllegalStack in <a href="https://github.com/dniym/IllegalStack/wiki/Messages.yml">messages.yml</a>
 5) <a href="https://github.com/dniym/IllegalStack/wiki/ItemScanDelay.yml">Item Scan Delay</a> - Adjust the delay between item scans (warning increasing this value too much may allow items to be missed in player inventories!) 
 
+# **1.16 ONLY Protections **
+1. Prevents the piglin dupe
+   * <A href="https://github.com/dniym/IllegalStack/wiki/PreventPiglinDupe">Piglin Dupe Exploit</a>.
 # **1.15 ONLY Protections **
 1. Prevents the tripwire dupe
    * <A href="https://github.com/dniym/IllegalStack/wiki/PreventTripwireDupe">Tripwire Dupe Exploit</a>.
@@ -60,7 +63,7 @@ Illegal Stack offers the following features and protections:
 15.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventEndPortalDestruction"> Prevents players from using dispensers / droppers from breaking end portals.</a>
 16.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventMinecartsInBoats"> Prevents minecarts from being able to mount boats, typically only possible with a hacked client used to dupe.
 17.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventLavaDupe"> Prevents players from using a dupe involving lava and a hopper/hopper minecart.
-
+18.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventBedExplosions"> Prevent players from using beds in the end/nether as cheap explosives for PVP and destroying blocks.
 # **Multi Version Protections: **
 _**(may not be active in ALL server versions but not specific to a single version)**_
 1. <A href="https://github.com/dniym/IllegalStack/wiki/PreventBedrockDestruction">Prevent's players from being able to destroy bedrock.</a>
@@ -87,3 +90,4 @@ _**(Most of the following are not needed for most users of this plugin, they are
 7) <A href="https://github.com/dniym/IllegalStack/wiki/DestroyInvalidShulkers">Ability to destroy shulkers with invalid meta data tags.</a> (REQUIRES [NBT API](https://www.spigotmc.org/resources/nbt-api.7939/) )
 8) <A href="https://github.com/dniym/IllegalStack/wiki/RemoveAllRenamedItems">Will remove any item that has been renamed via an anvil or /give command unless the player has the IllegalStack.RenameBypass permission</a>
 9) <A href="https://github.com/dniym/IllegalStack/wiki/PreventHeadInsideBlock">Prevent players from using vehicles to glitch their heads inside blocks.
+10 <A href="https://github.com/dniym/IllegalStack/wiki/IgnoreAllShulkerPlaceChecks">Forces the plugin to Ignore any shulker place event. This will disable removal of stacked items when a shulker is placed
