@@ -30,6 +30,9 @@ Illegal Stack offers the following features and protections:
 1. <A href="https://github.com/dniym/IllegalStack/wiki/PreventVillagerSwimExploit">Prevents villager swim exploit.</a>
 2. <A href="https://github.com/dniym/IllegalStack/wiki/PreventExcessiveFireworkExploit">Excessive firework exploit.</a>
 
+# **1.13+ Protections:**
+1. <A href="https://github.com/dniym/IllegalStack/wiki/PreventRecordDupe">Prevents players from mass farming records with a single block of TNT and a skeleton.</a>
+
 # **1.12 Protections:**
 1. <A href="https://github.com/dniym/IllegalStack/wiki/PreventRecipeDupe">Prevents the recipe book dupe.</a>
 2. <A href="https://github.com/dniym/IllegalStack/wiki/PreventItemFramePistonDupe">Prevents the item frame / piston dupe.</a>
