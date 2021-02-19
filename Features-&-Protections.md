@@ -10,6 +10,8 @@ Illegal Stack offers the following features and protections:
 # **1.16 ONLY Protections **
 1. Prevents the piglin dupe
    * <A href="https://github.com/dniym/IllegalStack/wiki/PreventPiglinDupe">Piglin Dupe Exploit</a>.
+2. Prevents crashing the server using a downward facing dispenser + flint and steel
+   * <A href="https://github.com/dniym/IllegalStack/wiki/PreventShulkerCrash2">Prevent Shulker Crash w/ flint</a>.
 # **1.15 ONLY Protections **
 1. Prevents the tripwire dupe
    * <A href="https://github.com/dniym/IllegalStack/wiki/PreventTripwireDupe">Tripwire Dupe Exploit</a>.
@@ -36,7 +38,8 @@ Illegal Stack offers the following features and protections:
 # **1.12 Protections:**
 1. <A href="https://github.com/dniym/IllegalStack/wiki/PreventRecipeDupe">Prevents the recipe book dupe.</a>
 2. <A href="https://github.com/dniym/IllegalStack/wiki/PreventItemFramePistonDupe">Prevents the item frame / piston dupe.</a>
-   
+3. <A href="https://github.com/dniym/IllegalStack/wiki/PreventShulkerCrash">Prevents players from using a dispenser to place a shulker above the max build height, crashing the server.</a>
+
 # **Protections affecting ALL versions of spigot/minecraft:**
 1. <A href="https://github.com/dniym/IllegalStack/wiki/BlockNonPlayersInEndPortal">End</a> and <A href="https://github.com/dniym/IllegalStack/wiki/BlockNonPlayersInNetherPortal">Nether</a> portal duping methods.
 2. <A href="https://github.com/dniym/IllegalStack/wiki/RemoveBooksNotMatchingCharset">Oversized Chunk Saving exploit with signs and books.</a>
@@ -67,6 +70,7 @@ Illegal Stack offers the following features and protections:
 16.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventMinecartsInBoats"> Prevents minecarts from being able to mount boats, typically only possible with a hacked client used to dupe.
 17.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventLavaDupe"> Prevents players from using a dupe involving lava and a hopper/hopper minecart.
 18.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventBedExplosions"> Prevent players from using beds in the end/nether as cheap explosives for PVP and destroying blocks.
+19.  <A href="https://github.com/dniym/IllegalStack/wiki/PreventRecordDupe">Prevents an exploit using tnt, a skeleton and a pit full of creepers, used to mass farm records all at once.</a>
 # **Multi Version Protections: **
 _**(may not be active in ALL server versions but not specific to a single version)**_
 1. <A href="https://github.com/dniym/IllegalStack/wiki/PreventBedrockDestruction">Prevent's players from being able to destroy bedrock.</a>
