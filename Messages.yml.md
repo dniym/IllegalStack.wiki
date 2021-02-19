@@ -20,6 +20,7 @@ Several placeholders are used to send data to the messages, you'll want to keep 
 ```
 ```
 PluginPrefix: '[IllegalStack] -'
+PluginTeleportText: 'Click to teleport here'
 MinecartMount Prevented a ~entity~ from being able to mount a ~vehicle~ @
 PlayerDisabledRidingChestedMsg &cSorry, taming creatures that can carry chests is disabled!
 ChestRemoved: removed a chest from a ~entity~ @
@@ -119,5 +120,7 @@ ItemTypeRemoved: Found a blacklisted item type: ~item~ in ~player~'s inventory, 
 CustomAttribsRemoved2: Removed ~item~ with Custom Attributes worn by ~name~ (~attributes~)
 GenericItemRemoval: ~item~ removed by protection ~protection~, found on source ~source~
 StaffMsgUnderNether: ~name~ has been killed for flying under the nether floor @
-StaffMsgBedExplosion: Prevented a bed from being used as an explosive @,
+StaffMsgBedExplosion: Prevented a bed from being used as an explosive @
+StaffMsgDispenerFlint: 'Detected a downward facing dispenser from dispensing flint and steel which would crash the server @'
+StaffMsgDropperExploit: 'Detected a hopper/dropper loop exploit and removed a dispenser/dropper @'
 ```
