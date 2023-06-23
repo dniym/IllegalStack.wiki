@@ -22,7 +22,7 @@ Illegal Stack offers the following features and protections:
    * <A href="https://github.com/dniym/IllegalStack/wiki/VillagerRestockTime">broken restock timer exploit</a>.
 2. Prevents Entity Related Lag Exploits
    * <A href="https://github.com/dniym/IllegalStack/wiki/PreventVibratingBlocks">Vibrating Block Exploit</a>.
-   * <A href="https://github.com/dniym/IllegalStack/wiki/PreventProjectileExploit">Projectiles & Water Exploit</a>.
+   * <A href="https://github.com/dniym/IllegalStack/wiki/PreventProjectileExploit2">Projectiles & Water Exploit</a>.
 
 # **1.14 Protections:**
  
