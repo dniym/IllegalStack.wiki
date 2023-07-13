@@ -7,4 +7,5 @@ Prevents players from attaching tripwire hooks to trapdoors, this exploit whenev
 To enable / disable this protection use the following command: **/istack toggle PreventTripwireDupe**
 
 ***
-This protection has no extra options.
+This protection has the following extra options:
+* **<A href="https://github.com/dniym/IllegalStack/wiki/PreventStringDupe">PreventStringDupe</a>** - _Prevents players from duping string._
